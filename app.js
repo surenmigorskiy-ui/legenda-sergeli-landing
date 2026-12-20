@@ -31,12 +31,31 @@ if (menuBtn && drawer) {
 
 // Uzbek copy only. Russian is the HTML source and is restored unchanged.
 const UZ = {
+  "faq.map": "Xaritada koʻrish",
+  "faq.whereA": "Tursunzoda koʻchasi, 14-uydagi Golden Life savdo markazining 5-qavatiga koʻtariling. Ish kunlari 07:00 dan 00:00 gacha, dam olish kunlari 09:00 dan 22:00 gacha ishlaymiz.",
+  "faq.where": "Klub qayerda va qachon ochiq?",
+  "faq.womenA": "Ha, ayollar uchun 200 m² maydonga ega alohida trenajyor zali bor. Undan foydalanish narxga kiradi.",
+  "faq.women": "Ayollar uchun alohida zal bormi?",
+  "faq.costA": "Odatiy tarif boʻyicha birinchi toʻlov 629 000 soʻm. Bu summaga oylik toʻlov 430 000 soʻm va bir martalik kirish badali 199 000 soʻm kiradi. Keyingi oylar uchun toʻlov 430 000 soʻm.",
+  "faq.cost": "Obunaga oʻtish qancha turadi?",
+  "faq.trialA": "Sinov oyi uchun 299 000 soʻm toʻlaysiz. Bu oyda kirish badali olinmaydi.",
+  "faq.trial": "Birinchi oy uchun qancha toʻlayman?",
+  "faq.title": "Koʻp beriladigan savollar",
+  "close": "Yopish",
+  "map.in": "Kattalashtirish",
+  "map.out": "Kichraytirish",
+  "map.enlarge": "Sxemani kattalashtirish",
+  "gallery.next": "Keyingi",
+  "gallery.back": "Oldingi",
+  "nav.faq": "Savollar",
+  "hero.price": "Sinov oyi 299 000 soʻm",
+  "hero.location": "Sergeli · Golden Life · 5-qavat",
   "footer.data": "Tashriflar statistikasi",
   "sub.fee": "199 000 soʻm",
   "sub.once": "Kirish badali",
   "sub.rate": "430 000 soʻm",
   "sub.monthly": "Oylik toʻlov",
-  "plan.deadline": "2027-yil 31-yanvargacha rasmiylashtiring. 31-yanvar ham kiradi.",
+  "plan.deadline": "Oxirgi rasmiylashtirish kuni — 2027-yil 31-yanvar.",
   "hero.terms": "2027-yil 31-yanvargacha · Shartlar",
   "cta.rates": "Telegramda soʻrash",
   "sub.stopText": "Keyingi toʻlov yechilishidan oldin menejerga yoki klubning Telegram-botiga yozib, obunani uzaytirmaslikni soʻrang.",
@@ -48,15 +67,14 @@ const UZ = {
   "lang.label": "Til",
   "nav.why": "Nega biz",
   "nav.activities": "Yoʻnalishlar",
-  "nav.plans": "Sinov oyi",
+  "nav.plans": "Narxlar",
   "nav.about": "Klub haqida",
   "nav.contact": "Kontaktlar",
   "nav.call": "Qoʻngʻiroq: +998 78 555 75 55",
   "hero.alt": "Legenda®dagi mashgʻulotlar",
   "hero.title": "Oʻzingni<br />oʻzing <span class=\"accent\">qil</span>",
-  "hero.lead":
-    "Legenda<span class=\"tm\">®</span> Fitness Sergeli — kuch va xarakter tarbiyalanadigan joy",
-  "hero.try": "Sinov oyi 299 000 soʻm",
+  "hero.lead": "Trenajyor zallari, guruh mashgʻulotlari, sauna va hammom.",
+  "hero.try": "Telegram orqali yozilish",
   "cta.try": "Telegram orqali yozilish",
   "cta.call": "Qoʻngʻiroq qilish",
   "cta.write": "Telegramga yozish",
@@ -76,36 +94,36 @@ const UZ = {
   "act.title": "Yoʻnalishlar va zonalar",
   "act.sub": "Legenda<span class=\"tm\">®</span> Sergeli fitnes-klubi — bu:",
   "act.1.alt": "Umumiy trenajyor zali",
-  "act.1": "Umumiy trenajyor zali: kuch, funksional va kardio trenajyorlar",
+  "act.1": "Kuch va kardio trenajyorlari bilan jihozlangan 650 m² umumiy zal",
   "act.2.alt": "Kardiozona",
   "act.2": "Klubning ikkinchi qavatidagi kardiozona",
   "act.3.alt": "Guruh dasturlari zali",
-  "act.3": "Guruh dasturlari: aerobika, kuch, raqs, body and mind",
+  "act.3": "Raqs va aerobikadan tortib kuch mashqlarigacha boʻlgan guruh mashgʻulotlari",
   "act.4.alt": "Yakka kurashlar zonasi",
   "act.4": "Yakka kurashlar zonasi — 150 m²",
   "act.5.alt": "Funksional trening anjomlari",
   "act.5": "Ogʻirlik va funksional trening uchun anjomlar",
   "act.6.label": "200 m²",
-  "act.6": "Ayollar trenajyor zali — alohida makon",
+  "act.6": "Ayollar uchun alohida trenajyor zali",
   "act.7.label": "Choʻzilish",
   "act.7.alt": "Choʻzilish zonasi",
   "act.7": "Ikkinchi qavatda choʻzilish uchun alohida zona",
   "act.8.label": "Bolalar",
   "act.8": "Bolalar guruh dasturlari zali va bolalar kiyinish xonasi",
   "act.9.label": "Trener",
-  "act.9": "Shaxsiy trening: tajribali instruktorlar bilan individual mashgʻulotlar",
+  "act.9": "Trener bilan individual mashgʻulotlar. Narxini alohida soʻrang.",
   "recovery.title": "Tiklanish zonalari",
   "act.10.label": "Sauna",
   "act.10": "Fin saunasi — erkaklar va ayollar kiyinish xonalaridagi quruq bugʻxona",
   "act.11.label": "Hammom",
   "act.11": "Turk hammomi — erkaklar va ayollar kiyinish xonalaridagi nam bugʻxona",
   "scheme.title": "Klub sxemasi",
-  "scheme.sub": "Klubning ikki qavatida zallar, kiyinish xonalari va bugʻxonalar qayerda joylashganini koʻring.",
+  "scheme.sub": "Klub ikki qavatni egallaydi. Kirish Golden Life savdo markazining 5-qavatida.",
   "scheme.alt": "Legenda Sergeli klubining ikki qavatli sxemasi",
   "plans.title": "Sinov oyi",
   "plan.kicker": "Yangi mehmonlar uchun",
   "plan.name": "Hammasi narxga kiradi",
-  "plan.desc": "Bir oy davomida kirish badalisiz mashq qiling. Keyin obunani rasmiylashtirishni oʻzingiz hal qilasiz.",
+  "plan.desc": "Bir oy davomida kirish badalisiz mashq qiling. Keyin mashgʻulotlarni davom ettirishni oʻzingiz hal qilasiz.",
   "plans.shared": "Narxga nimalar kiradi?",
   "feat.1": "Umumiy va ayollar trenajyor zallari",
   "feat.2": "Guruh dasturlari",
@@ -115,14 +133,11 @@ const UZ = {
   "feat.6": "Turk hammomi",
   "feat.7": "Bolalar guruh dasturlari zali",
   "help.title": "Sinov oyidan keyin",
-  "help.sub": "Davom etmoqchi boʻlsangiz, obunani rasmiylashtiring. Kirish badalini faqat bir marta toʻlaysiz. Keyin faqat oylik toʻlov qoladi.",
-  "promo.title": "Klub <span class=\"accent\">ichida</span>",
-  "promo.1": "Klub sxemasini koʻrish",
-  "promo.2": "Mashgʻulot turini tanlash",
+  "help.sub": "Davom etmoqchimisiz? Obunani rasmiylashtirganda bir marta kirish badalini toʻlaysiz. Keyingi oylarda faqat oylik toʻlov qoladi.",
   "about.alt": "Legenda® Sergeli klubiga kirish",
-  "about.eyebrow": "Ertaga emas. Hozir.",
+  "about.eyebrow": "Golden Life · 5-qavat",
   "about.ctaTitle": "Sizni Legenda<span class=\"tm\">®</span> Sergelida kutamiz",
-  "about.ctaLead": "Birinchi tashrif vaqtini tanlash uchun Telegram orqali yozing yoki qoʻngʻiroq qiling.",
+  "about.ctaLead": "Birinchi tashrif vaqtini Telegram yoki telefon orqali tanlang.",
   "footer.title": "Kontaktlar",
   "footer.addr": "Toshkent, Tursunzoda koʻchasi, 14<br />Golden Life savdo markazi, 5-qavat",
   "footer.hours": "Dush–Juma 07:00–00:00<br />Shan–Yak 09:00–22:00",
@@ -214,7 +229,9 @@ function startCounts() {
 
 function updateTrialStatus(uz) {
   if (Date.now() < Date.parse("2027-02-01T00:00:00+05:00")) return;
+  document.querySelectorAll("[data-trial-only]").forEach(node => node.hidden = true);
   const expired = {
+    "hero.price": ["", ""],
     "meta.title": ["Legenda® Сергели — фитнес-клуб в ТРЦ Golden Life", "Legenda® Sergeli — Golden Life savdo markazidagi fitnes klub"],
     "nav.plans": ["Условия", "Shartlar"],
     "hero.terms": ["Условия посещения", "Tashrif shartlari"],
@@ -318,14 +335,12 @@ if (!reduceMotion && "IntersectionObserver" in window) {
   }
 
   const sections = [
-    [".hero", [".hero__title", ".hero__lead", ".hero__cta .btn"]],
     [".why", [".why-cell"]],
     [".activities", [".section-title", ".section-sub", ".slide"]],
     [".recovery", [".section-title", ".zone"]],
     [".scheme", [".section-title", ".section-sub", ".scheme__figure"]],
     [".plans", [".section-title", ".plan", ".plans__shared"]],
     [".help", [".help__title", ".help__sub", ".renewal", ".cta-stack .btn"]],
-    [".promos", [".promo-heading", ".promo-card"]],
     [".about", [".about__eyebrow", ".about__cta-title", ".about__cta-lead", ".about .cta-stack .btn"]],
   ];
 
@@ -398,6 +413,7 @@ function setupCounts() {
       headers:{"Content-Type":"text/plain;charset=UTF-8"}
     }).catch(() => {});
   }
+  let lastLanguage = document.documentElement.lang;
   count("page_view","page");
   const card = document.getElementById("trial-month");
   if (card && "IntersectionObserver" in window) {
@@ -410,7 +426,12 @@ function setupCounts() {
     observer.observe(card);
   }
   document.querySelectorAll("[data-set-lang]").forEach(btn => {
-    btn.addEventListener("click", () => count("language_change","header"));
+    btn.addEventListener("click", () => {
+      if (lastLanguage !== document.documentElement.lang) {
+        lastLanguage = document.documentElement.lang;
+        count("language_change","header");
+      }
+    });
   });
   document.addEventListener("click", e => {
     const a = e.target.closest("a[href]");
@@ -432,3 +453,118 @@ if (typeof window.addEventListener === "function") {
   };
   checkDeadline();
 }
+
+// Keep contact actions reachable while browsing long sections on a phone.
+function enhanceLanding() {
+  document.documentElement.classList.remove("no-js");
+  const header = document.querySelector(".header");
+  const bar = document.querySelector(".mobile-contact");
+  const intro = document.querySelector(".hero__cta");
+  const end = document.querySelector("#about");
+  const inlineActions = Array.from(document.querySelectorAll("#trial-month .cta-stack, #subscription .cta-stack"));
+  const slider = document.querySelector("#activitySlider");
+  const nav = document.querySelector(".gallery-nav");
+  const overlay = document.querySelector("#floorplan");
+  const planLink = document.querySelector(".scheme-link");
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const closeMenu = () => {
+    drawer.classList.remove("is-open");
+    menuBtn.setAttribute("aria-expanded", "false");
+  };
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && drawer.classList.contains("is-open")) {
+      closeMenu();
+      menuBtn.focus();
+    }
+  });
+  document.addEventListener("click", e => {
+    if (drawer.classList.contains("is-open") && !drawer.contains(e.target) && !menuBtn.contains(e.target)) closeMenu();
+  });
+  header.addEventListener("focusout", e => {
+    if (e.relatedTarget && !header.contains(e.relatedTarget)) closeMenu();
+  });
+  const updateBar = () => {
+    const scrolled = window.scrollY > 44;
+    header.classList.toggle("scrolled", scrolled);
+    bar.hidden = desktopQuery.matches || intro.getBoundingClientRect().bottom > 72 ||
+      end.getBoundingClientRect().top < window.innerHeight * .7 ||
+      inlineActions.some(actions => {
+        const bounds = actions.getBoundingClientRect();
+        return bounds.top < window.innerHeight - 50 && bounds.bottom > 68;
+      });
+  };
+  let queued = false;
+  const onScroll = () => {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(() => { updateBar(); queued = false; });
+    }
+  };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  window.addEventListener("pageshow", onScroll);
+  updateBar();
+
+  const items = Array.from(slider.children);
+  const prev = nav.querySelector('[data-step="-1"]');
+  const next = nav.querySelector('[data-step="1"]');
+  const position = nav.querySelector(".gallery-index");
+  const offset = i => items[i].offsetLeft - items[0].offsetLeft;
+  function selectedIndex() {
+    if (slider.scrollLeft > 1 && slider.scrollLeft + slider.clientWidth >= slider.scrollWidth - 2) return items.length - 1;
+    return items.reduce((best, _, i) =>
+      Math.abs(offset(i) - slider.scrollLeft) < Math.abs(offset(best) - slider.scrollLeft) ? i : best, 0);
+  }
+  function refreshGallery() {
+    nav.hidden = desktopQuery.matches || slider.scrollWidth <= slider.clientWidth + 1;
+    if (nav.hidden) return;
+    const current = selectedIndex();
+    prev.disabled = current === 0;
+    next.disabled = current === items.length - 1;
+    const text = (current + 1) + " / " + items.length;
+    if (position.textContent !== text) position.textContent = text;
+  }
+  function move(step) {
+    const target = Math.max(0, Math.min(items.length - 1, selectedIndex() + step));
+    slider.scrollTo({left:offset(target), behavior:reduce.matches ? "instant" : "smooth"});
+  }
+  prev.addEventListener("click", () => move(-1));
+  next.addEventListener("click", () => move(1));
+  slider.addEventListener("keydown", e => {
+    if (nav.hidden || !["ArrowLeft","ArrowRight"].includes(e.key)) return;
+    e.preventDefault();
+    move(e.key === "ArrowRight" ? 1 : -1);
+  });
+  slider.addEventListener("scroll", refreshGallery, {passive:true});
+  window.addEventListener("resize", refreshGallery);
+  refreshGallery();
+
+  if (typeof overlay.showModal === "function") {
+    const frame = overlay.querySelector(".floorplan-scroll");
+    const image = frame.querySelector("img");
+    const smaller = overlay.querySelector('[data-zoom="out"]');
+    const larger = overlay.querySelector('[data-zoom="in"]');
+    function resizePlan(requested) {
+      const width = Math.min(2400, Math.max(frame.clientWidth, requested));
+      const centerX = (frame.scrollLeft + frame.clientWidth / 2) / Math.max(1,image.offsetWidth);
+      const centerY = (frame.scrollTop + frame.clientHeight / 2) / Math.max(1,image.offsetHeight);
+      image.style.width = width + "px";
+      frame.scrollLeft = centerX * width - frame.clientWidth / 2;
+      frame.scrollTop = centerY * image.offsetHeight - frame.clientHeight / 2;
+      smaller.disabled = width <= frame.clientWidth;
+      larger.disabled = width >= 2400;
+    }
+    planLink.addEventListener("click", e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      overlay.showModal();
+      resizePlan(Math.max(1000,frame.clientWidth));
+      frame.scrollTo(0,0);
+    });
+    smaller.addEventListener("click", () => resizePlan(image.offsetWidth / 1.5));
+    larger.addEventListener("click", () => resizePlan(image.offsetWidth * 1.5));
+    overlay.querySelector("[data-close]").addEventListener("click", () => overlay.close());
+    overlay.addEventListener("click", e => { if (e.target === overlay) overlay.close(); });
+  }
+}
+if (typeof window.addEventListener === "function") enhanceLanding();

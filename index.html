@@ -1,21 +1,38 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" class="no-js">
 <head>
   <meta charset="utf-8" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Пробный месяц за 299 000 сум — Legenda® Сергели" />
-  <meta property="og:description" content="Тренажёрные залы, групповые занятия, сауна и хамам в ТРЦ Golden Life. Оформите пробный месяц за 299 000 сум до 31 января 2027 года включительно." />
+  <meta property="og:title" content="Legenda® Сергели — фитнес-клуб в ТРЦ Golden Life" />
+  <meta property="og:description" content="Тренажёрные залы, групповые занятия, сауна и хамам в ТРЦ Golden Life. Цены, условия подписки и запись в клуб." />
   <meta property="og:image" content="https://surenmigorskiy-ui.github.io/legenda-sergeli-landing/assets/hero.webp" />
+  <link rel="canonical" href="https://surenmigorskiy-ui.github.io/legenda-sergeli-landing/" />
+  <meta name="theme-color" content="#101010" />
+  <meta property="og:url" content="https://surenmigorskiy-ui.github.io/legenda-sergeli-landing/" />
+  <meta property="og:locale" content="ru_UZ" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title data-i18n="meta.title">Пробный месяц за 299 000 сум — Legenda® Сергели</title>
   <meta name="description" data-i18n-content="meta.description" content="Пробный месяц за 299 000 сум в Legenda® Сергели. Оформите до 31 января 2027 года включительно. ТРЦ Golden Life, 5-й этаж." />
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ExerciseGym",
+    "name":"Legenda Fitness Сергели",
+    "url":"https://surenmigorskiy-ui.github.io/legenda-sergeli-landing/",
+    "telephone":"+998785557555",
+    "image":"https://surenmigorskiy-ui.github.io/legenda-sergeli-landing/assets/activity-strength.webp",
+    "address":{"@type":"PostalAddress","streetAddress":"ул. Турсунзода, 14, ТРЦ Golden Life, 5-й этаж","addressLocality":"Ташкент","addressCountry":"UZ"},
+    "openingHours":["Mo-Fr 07:00-00:00","Sa-Su 09:00-22:00"],
+    "sameAs":["https://www.instagram.com/legendafitness__sergeli/","https://legendafitness.uz/sergeli/"]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Roboto+Flex:opsz,wght@8..144,500..900&display=swap" rel="stylesheet" />
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=jan27" />
+  <link rel="stylesheet" href="styles.css?v=sergeli3" />
 </head>
 <body>
   <div class="page">
@@ -41,8 +58,8 @@
       <nav class="drawer" id="drawer">
         <a href="#why" data-i18n="nav.why">Почему мы</a>
         <a href="#activities" data-i18n="nav.activities">Направления</a>
-        <a href="#plans" data-i18n="nav.plans">Пробный месяц</a>
-        <a href="#about" data-i18n="nav.about">О клубе</a>
+        <a href="#plans" data-i18n="nav.plans">Цены</a>
+        <a href="#faq" data-i18n="nav.faq">Вопросы</a>
         <a href="#contact" data-i18n="nav.contact">Контакты</a>
         <a href="https://t.me/LegendaUZ_01_bot" target="_blank" rel="noopener" data-i18n="cta.write">Написать в Telegram</a>
         <a class="drawer__call" href="tel:+998785557555" data-i18n="nav.call">Позвонить: +998 78 555 75 55</a>
@@ -54,16 +71,16 @@
         <img src="assets/hero.webp" alt="Тренировки в Legenda®" data-i18n-alt="hero.alt" width="1451" height="1600" fetchpriority="high" />
         <div class="hero__shade" aria-hidden="true"></div>
         <div class="hero__copy">
+          <p class="hero-location" data-i18n="hero.location">Сергели · Golden Life · 5-й этаж</p>
           <h1 class="hero__title" data-i18n-html="hero.title">
             Сделай<br />
             себя <span class="accent">сам</span>
           </h1>
-          <p class="hero__lead" data-i18n-html="hero.lead">
-            Legenda<span class="tm">®</span> Fitness Сергели — место, где растят силу и характер
-          </p>
+          <p class="hero__lead" data-i18n-html="hero.lead">Тренажёрные залы, групповые занятия, сауна и хамам.</p>
+          <p class="hero-offer" data-i18n="hero.price">Пробный месяц за 299 000 сум</p>
           <a class="hero__terms" href="#plans" data-i18n="hero.terms">До 31 января 2027 включительно · Условия</a>
           <div class="cta-stack hero__cta">
-            <a class="btn btn--red" href="https://t.me/LegendaUZ_01_bot" target="_blank" rel="noopener" data-i18n="hero.try">Пробный месяц за 299 000 сум</a>
+            <a class="btn btn--red" href="https://t.me/LegendaUZ_01_bot" target="_blank" rel="noopener" data-i18n="hero.try">Записаться в Telegram</a>
             <a class="btn btn--ghost" href="tel:+998785557555" data-i18n="cta.call">Позвонить</a>
           </div>
         </div>
@@ -72,6 +89,10 @@
             <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
           </svg>
         </a>
+      </div>
+      <div class="mobile-contact" hidden>
+        <a class="btn btn--red" href="https://t.me/LegendaUZ_01_bot" target="_blank" rel="noopener" data-i18n="cta.try">Записаться в Telegram</a>
+        <a class="btn btn--ghost" href="tel:+998785557555" data-i18n="cta.call">Позвонить</a>
       </div>
     </section>
 
@@ -119,98 +140,6 @@
       </svg>
     </div>
 
-    <section class="activities" id="activities">
-      <div class="section-pad">
-        <h2 class="section-title section-title--left" data-i18n="act.title">Направления и зоны</h2>
-        <p class="section-sub" data-i18n-html="act.sub">Фитнес-клуб Legenda<span class="tm">®</span> Сергели — это:</p>
-      </div>
-      <div class="slider" id="activitySlider">
-        <article class="slide">
-          <img class="slide__img--strength" src="assets/activity-strength.webp" alt="Общий тренажёрный зал" data-i18n-alt="act.1.alt" width="2000" height="1333" loading="lazy" decoding="async" />
-          <div class="slide__bar"></div>
-          <p data-i18n="act.1">Общий тренажёрный зал: силовые, функциональные и кардио-тренажёры</p>
-        </article>
-        <article class="slide">
-          <img class="slide__img--cardio" src="assets/activity-cardio.webp" alt="Кардиозона" data-i18n-alt="act.2.alt" width="2000" height="1333" loading="lazy" decoding="async" />
-          <div class="slide__bar"></div>
-          <p data-i18n="act.2">Кардиозона на втором этаже клуба</p>
-        </article>
-        <article class="slide">
-          <img class="slide__img--group" src="assets/activity-group.webp" alt="Зал групповых программ" data-i18n-alt="act.3.alt" width="2000" height="1333" loading="lazy" decoding="async" />
-          <div class="slide__bar"></div>
-          <p data-i18n="act.3">Групповые программы: аэробные, силовые, танцевальные, body and mind</p>
-        </article>
-        <article class="slide">
-          <img class="slide__img--fight" src="assets/activity-fight.webp" alt="Зона единоборств" data-i18n-alt="act.4.alt" width="2000" height="1333" loading="lazy" decoding="async" />
-          <div class="slide__bar"></div>
-          <p data-i18n="act.4">Зона единоборств — 150 м²</p>
-        </article>
-        <article class="slide">
-          <img class="slide__img--func" src="assets/activity-func.webp" alt="Инвентарь для функционального тренинга" data-i18n-alt="act.5.alt" width="2000" height="1333" loading="lazy" decoding="async" />
-          <div class="slide__bar"></div>
-          <p data-i18n="act.5">Инвентарь для работы с отягощением и функционального тренинга</p>
-        </article>
-        <article class="slide slide--text">
-          <div class="slide__panel">
-            <strong data-i18n="act.6.label">200 м²</strong>
-          </div>
-          <div class="slide__bar"></div>
-          <p data-i18n="act.6">Женский тренажёрный зал — отдельное пространство</p>
-        </article>
-        <article class="slide">
-          <img class="slide__img--stretch" src="assets/activity-stretch.webp" alt="Зона растяжки" data-i18n-alt="act.7.alt" width="960" height="640" loading="lazy" decoding="async" />
-          <div class="slide__bar"></div>
-          <p data-i18n="act.7">Отдельная зона для растяжки на втором этаже</p>
-        </article>
-        <article class="slide slide--text">
-          <div class="slide__panel">
-            <strong data-i18n="act.8.label">Дети</strong>
-          </div>
-          <div class="slide__bar"></div>
-          <p data-i18n="act.8">Детский зал групповых программ и детская раздевалка</p>
-        </article>
-        <article class="slide slide--text">
-          <div class="slide__panel">
-            <strong data-i18n="act.9.label">Тренер</strong>
-          </div>
-          <div class="slide__bar"></div>
-          <p data-i18n="act.9">Персональный тренинг: индивидуальные занятия с опытными инструкторами</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="recovery" id="recovery">
-      <div class="section-pad">
-        <h2 class="section-title section-title--left" data-i18n="recovery.title">Зоны для восстановления</h2>
-      </div>
-      <div class="recovery__grid">
-        <article class="zone zone--text">
-          <div class="slide__panel">
-            <strong data-i18n="act.10.label">Сауна</strong>
-          </div>
-          <div class="slide__bar"></div>
-          <p data-i18n="act.10">Финская сауна — сухая парная в мужской и женской раздевалках</p>
-        </article>
-        <article class="zone zone--text">
-          <div class="slide__panel">
-            <strong data-i18n="act.11.label">Хамам</strong>
-          </div>
-          <div class="slide__bar"></div>
-          <p data-i18n="act.11">Турецкий хамам — влажная парная в мужской и женской раздевалках</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="scheme" id="scheme">
-      <div class="section-pad">
-        <h2 class="section-title section-title--left" data-i18n="scheme.title">Схема клуба</h2>
-        <p class="section-sub" data-i18n="scheme.sub">Посмотрите, где находятся залы, раздевалки и парные на двух этажах клуба.</p>
-      </div>
-      <figure class="scheme__figure">
-        <img src="assets/scheme.webp" alt="Схема двух этажей клуба Legenda Сергели" data-i18n-alt="scheme.alt" width="2000" height="909" loading="lazy" decoding="async" />
-      </figure>
-    </section>
-
     <section class="plans plans--single" id="plans">
       <h2 class="section-title" data-i18n="plans.title">Пробный месяц</h2>
 
@@ -218,7 +147,7 @@
         <p class="plan__diff" data-i18n="plan.kicker">Для новых гостей</p>
         <div class="plan__time" data-i18n="plan.price">299 000 сум</div>
         <h3 class="plan__name" data-i18n="plan.name">Всё включено</h3>
-        <p class="plan__desc" data-i18n="plan.desc">Месяц тренировок без вступительного взноса. Продолжать ли занятия по подписке, решаете вы.</p>
+        <p class="plan__desc" data-i18n="plan.desc">Тренируйтесь целый месяц без вступительного взноса. После пробного месяца вы сами решаете, продолжать ли занятия.</p>
         <p class="offer-deadline" data-i18n="plan.deadline">Оформите до 31 января 2027 года включительно</p>
         <div class="cta-stack">
           <a class="btn btn--red btn--offer" href="https://t.me/LegendaUZ_01_bot" target="_blank" rel="noopener" data-i18n="cta.try">Записаться в Telegram</a>
@@ -249,7 +178,7 @@
 
     <section class="help" id="subscription">
       <h2 class="help__title" data-i18n="help.title">После пробного месяца</h2>
-      <p class="help__sub" data-i18n="help.sub">Если захотите продолжить, оформите подписку. При оформлении вы один раз платите вступительный взнос, затем оплачиваете только месяцы тренировок.</p>
+      <p class="help__sub" data-i18n="help.sub">Решили остаться? При переходе на подписку вы один раз платите вступительный взнос. В следующие месяцы платите только за тренировки.</p>
       <div class="help__cards">
         <div class="renewal">
           <dl class="renewal__prices">
@@ -272,20 +201,137 @@
       </svg>
     </div>
 
-    <section class="promos promos--two">
-      <h2 class="promo-heading" data-i18n-html="promo.title">Клуб <span class="accent">изнутри</span></h2>
-      <a class="promo-card" href="#scheme">
-        <img src="assets/promo-1.webp" alt="" width="2000" height="1333" loading="lazy" decoding="async" />
-        <div class="promo-card__text">
-          <strong data-i18n="promo.1">Посмотреть схему клуба</strong>
+    <section class="activities" id="activities">
+      <div class="section-pad">
+        <h2 class="section-title section-title--left" data-i18n="act.title">Направления и зоны</h2>
+        <div class="gallery-nav" hidden>
+          <button type="button" aria-label="Назад" data-i18n-aria="gallery.back" aria-controls="activitySlider" data-step="-1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+          <span class="gallery-index" aria-live="polite">1 / 9</span>
+          <button type="button" aria-label="Вперёд" data-i18n-aria="gallery.next" aria-controls="activitySlider" data-step="1"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
         </div>
-      </a>
-      <a class="promo-card" href="#activities">
-        <img class="promo-card__gym" src="assets/promo-2.webp" alt="" width="2000" height="1333" loading="lazy" decoding="async" />
-        <div class="promo-card__text">
-          <strong data-i18n="promo.2">Выбрать направление</strong>
+      </div>
+      <div class="slider" id="activitySlider" role="region" aria-label="Направления и зоны" data-i18n-aria="act.title" tabindex="0">
+        <article class="slide">
+          <img class="slide__img--strength" src="assets/activity-strength.webp" alt="Общий тренажёрный зал" data-i18n-alt="act.1.alt" width="2000" height="1333" loading="lazy" decoding="async" />
+          <div class="slide__bar"></div>
+          <p data-i18n="act.1">Общий зал площадью 650 м² с силовыми и кардиотренажёрами</p>
+        </article>
+        <article class="slide">
+          <img class="slide__img--cardio" src="assets/activity-cardio.webp" alt="Кардиозона" data-i18n-alt="act.2.alt" width="2000" height="1333" loading="lazy" decoding="async" />
+          <div class="slide__bar"></div>
+          <p data-i18n="act.2">Кардиозона на втором этаже клуба</p>
+        </article>
+        <article class="slide">
+          <img class="slide__img--group" src="assets/activity-group.webp" alt="Зал групповых программ" data-i18n-alt="act.3.alt" width="2000" height="1333" loading="lazy" decoding="async" />
+          <div class="slide__bar"></div>
+          <p data-i18n="act.3">Групповые занятия, от танцев и аэробики до силовых тренировок</p>
+        </article>
+        <article class="slide">
+          <img class="slide__img--fight" src="assets/activity-fight.webp" alt="Зона единоборств" data-i18n-alt="act.4.alt" width="2000" height="1333" loading="lazy" decoding="async" />
+          <div class="slide__bar"></div>
+          <p data-i18n="act.4">Зона единоборств — 150 м²</p>
+        </article>
+        <article class="slide">
+          <img class="slide__img--func" src="assets/activity-func.webp" alt="Инвентарь для функционального тренинга" data-i18n-alt="act.5.alt" width="2000" height="1333" loading="lazy" decoding="async" />
+          <div class="slide__bar"></div>
+          <p data-i18n="act.5">Инвентарь для работы с отягощением и функционального тренинга</p>
+        </article>
+        <article class="slide slide--text">
+          <div class="slide__panel">
+            <strong data-i18n="act.6.label">200 м²</strong>
+          </div>
+          <div class="slide__bar"></div>
+          <p data-i18n="act.6">Отдельный женский тренажёрный зал</p>
+        </article>
+        <article class="slide">
+          <img class="slide__img--stretch" src="assets/activity-stretch.webp" alt="Зона растяжки" data-i18n-alt="act.7.alt" width="960" height="640" loading="lazy" decoding="async" />
+          <div class="slide__bar"></div>
+          <p data-i18n="act.7">Отдельная зона для растяжки на втором этаже</p>
+        </article>
+        <article class="slide slide--text">
+          <div class="slide__panel">
+            <strong data-i18n="act.8.label">Дети</strong>
+          </div>
+          <div class="slide__bar"></div>
+          <p data-i18n="act.8">Детский зал групповых программ и детская раздевалка</p>
+        </article>
+        <article class="slide slide--text">
+          <div class="slide__panel">
+            <strong data-i18n="act.9.label">Тренер</strong>
+          </div>
+          <div class="slide__bar"></div>
+          <p data-i18n="act.9">Индивидуальные занятия с тренером. Стоимость уточняйте отдельно.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="recovery" id="recovery">
+      <div class="section-pad">
+        <h2 class="section-title section-title--left" data-i18n="recovery.title">Зоны для восстановления</h2>
+      </div>
+      <div class="recovery__grid">
+        <article class="zone zone--text">
+          <div class="slide__panel">
+            <strong data-i18n="act.10.label">Сауна</strong>
+          </div>
+          <div class="slide__bar"></div>
+          <p data-i18n="act.10">Финская сауна — сухая парная в мужской и женской раздевалках</p>
+        </article>
+        <article class="zone zone--text">
+          <div class="slide__panel">
+            <strong data-i18n="act.11.label">Хамам</strong>
+          </div>
+          <div class="slide__bar"></div>
+          <p data-i18n="act.11">Турецкий хамам — влажная парная в мужской и женской раздевалках</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="scheme" id="scheme">
+      <div class="section-pad">
+        <h2 class="section-title section-title--left" data-i18n="scheme.title">Схема клуба</h2>
+        <p class="section-sub" data-i18n="scheme.sub">Клуб занимает два уровня. Вход на 5-м этаже ТРЦ Golden Life.</p>
+      </div>
+      <figure class="scheme__figure">
+        <a class="scheme-link" href="assets/scheme.webp" target="_blank" rel="noopener">
+        <img src="assets/scheme.webp" alt="Схема двух этажей клуба Legenda Сергели" data-i18n-alt="scheme.alt" width="2000" height="909" loading="lazy" decoding="async" />
+          <span data-i18n="map.enlarge">Увеличить схему</span>
+        </a>
+      </figure>
+      <dialog id="floorplan" aria-labelledby="scheme-heading">
+        <div class="floorplan-tools">
+          <strong id="scheme-heading" data-i18n="scheme.title">Схема клуба</strong>
+          <button type="button" data-zoom="out" aria-label="Уменьшить" data-i18n-aria="map.out">−</button>
+          <button type="button" data-zoom="in" aria-label="Увеличить" data-i18n-aria="map.in">+</button>
+          <button type="button" data-close aria-label="Закрыть" data-i18n-aria="close" autofocus>×</button>
         </div>
-      </a>
+        <div class="floorplan-scroll" tabindex="0">
+          <img src="assets/scheme.webp" loading="lazy" width="2000" height="909" alt="Схема двух этажей клуба Legenda Сергели" data-i18n-alt="scheme.alt" />
+        </div>
+      </dialog>
+    </section>
+
+    <section class="faq" id="faq">
+      <h2 class="section-title" data-i18n="faq.title">Частые вопросы</h2>
+      <div class="faq-list">
+        <details data-trial-only>
+          <summary data-i18n="faq.trial">Сколько я заплачу в первый месяц?</summary>
+          <p data-i18n="faq.trialA">За пробный месяц вы платите 299 000 сум. Вступительный взнос в этот момент платить не нужно.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.cost">Сколько стоит переход на подписку?</summary>
+          <p data-i18n="faq.costA">По обычному тарифу первый платёж составит 629 000 сум. В него входят 430 000 сум за месяц и разовый взнос 199 000 сум. Дальше — 430 000 сум в месяц.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.women">Есть ли отдельный женский зал?</summary>
+          <p data-i18n="faq.womenA">Да, в клубе есть отдельный женский тренажёрный зал площадью 200 м². Его посещение входит в стоимость.</p>
+        </details>
+        <details>
+          <summary data-i18n="faq.where">Как найти клуб и когда он открыт?</summary>
+          <p data-i18n="faq.whereA">Поднимитесь на 5-й этаж ТРЦ Golden Life на улице Турсунзода, 14. В будни клуб открыт с 07:00 до 00:00, в выходные — с 09:00 до 22:00.</p>
+          <a href="#contact" data-i18n="faq.map">Показать на карте</a>
+        </details>
+      </div>
     </section>
 
     <section class="about about--cta" id="about">
@@ -293,9 +339,9 @@
         <img src="assets/about.webp" alt="Вход в клуб Legenda® Сергели" data-i18n-alt="about.alt" width="2000" height="1333" loading="lazy" decoding="async" />
       </div>
       <div class="about__body">
-        <p class="about__eyebrow" data-i18n="about.eyebrow">Не завтра. Сейчас.</p>
+        <p class="about__eyebrow" data-i18n="about.eyebrow">ТРЦ Golden Life · 5-й этаж</p>
         <h2 class="about__cta-title" data-i18n-html="about.ctaTitle">Ждём вас в Legenda<span class="tm">®</span> Сергели</h2>
-        <p class="about__cta-lead" data-i18n="about.ctaLead">Напишите в Telegram или позвоните, чтобы выбрать время первого визита.</p>
+        <p class="about__cta-lead" data-i18n="about.ctaLead">Выберите время первого визита в Telegram или по телефону.</p>
         <div class="cta-stack">
           <a class="btn btn--red btn--offer" href="https://t.me/LegendaUZ_01_bot" target="_blank" rel="noopener" data-i18n="cta.try">Записаться в Telegram</a>
           <a class="btn btn--ghost" href="tel:+998785557555" data-i18n="cta.call">Позвонить</a>
@@ -319,7 +365,7 @@
           <iframe
             title="Legenda® Сергели на карте"
             data-i18n-title="map.title"
-            src="https://yandex.ru/map-widget/v1/?ll=69.207844%2C41.223093&amp;z=16&amp;ol=biz&amp;oid=81964937217"
+            loading="lazy" referrerpolicy="no-referrer" src="https://yandex.ru/map-widget/v1/?ll=69.207844%2C41.223093&amp;z=16&amp;ol=biz&amp;oid=81964937217"
             width="100%"
             height="400"
             frameborder="0"
@@ -342,6 +388,6 @@
     </footer>
   </div>
 
-  <script src="app.js?v=jan27"></script>
+  <script src="app.js?v=sergeli3"></script>
 </body>
 </html>
