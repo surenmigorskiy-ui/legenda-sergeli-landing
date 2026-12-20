@@ -31,14 +31,24 @@ if (menuBtn && drawer) {
 
 // Uzbek copy only. Russian is the HTML source and is restored unchanged.
 const UZ = {
-  "meta.title": "Test-drayv 299 000 soʻm — Legenda® Sergeli",
-  "meta.description":
-    "Legenda® Fitness Sergeli — Golden Life savdo markazi, Tursunzoda koʻchasi, 14. Test-drayv 299 000 soʻm, hammasi kiradi.",
+  "footer.data": "Tashriflar statistikasi",
+  "sub.fee": "199 000 soʻm",
+  "sub.once": "Kirish badali",
+  "sub.rate": "430 000 soʻm",
+  "sub.monthly": "Oylik toʻlov",
+  "plan.deadline": "2027-yil 31-yanvargacha rasmiylashtiring. 31-yanvar ham kiradi.",
+  "hero.terms": "2027-yil 31-yanvargacha · Shartlar",
+  "cta.rates": "Telegramda soʻrash",
+  "sub.stopText": "Keyingi toʻlov yechilishidan oldin menejerga yoki klubning Telegram-botiga yozib, obunani uzaytirmaslikni soʻrang.",
+  "sub.stop": "Obunani qanday bekor qilish mumkin?",
+  "plan.price": "299 000 soʻm",
+  "meta.title": "Sinov oyi 299 000 soʻm — Legenda® Sergeli",
+  "meta.description": "Legenda® Sergelida sinov oyi 299 000 soʻm. 2027-yil 31-yanvar kuni ham rasmiylashtirish mumkin. Golden Life savdo markazi, 5-qavat.",
   "menu.label": "Menyu",
   "lang.label": "Til",
   "nav.why": "Nega biz",
   "nav.activities": "Yoʻnalishlar",
-  "nav.plans": "Obuna",
+  "nav.plans": "Sinov oyi",
   "nav.about": "Klub haqida",
   "nav.contact": "Kontaktlar",
   "nav.call": "Qoʻngʻiroq: +998 78 555 75 55",
@@ -46,8 +56,8 @@ const UZ = {
   "hero.title": "Oʻzingni<br />oʻzing <span class=\"accent\">qil</span>",
   "hero.lead":
     "Legenda<span class=\"tm\">®</span> Fitness Sergeli — kuch va xarakter tarbiyalanadigan joy",
-  "hero.try": "Test-drayvni sinab koʻrish",
-  "cta.try": "Test-drayv 299 000 soʻm — hammasi kiradi",
+  "hero.try": "Sinov oyi 299 000 soʻm",
+  "cta.try": "Telegram orqali yozilish",
   "cta.call": "Qoʻngʻiroq qilish",
   "cta.write": "Telegramga yozish",
   "why.title": "Nega<br /><em>tanlashadi</em><br />Legenda<span class=\"tm\">®</span>",
@@ -90,13 +100,13 @@ const UZ = {
   "act.11.label": "Hammom",
   "act.11": "Turk hammomi — erkaklar va ayollar kiyinish xonalaridagi nam bugʻxona",
   "scheme.title": "Klub sxemasi",
-  "scheme.sub": "Klubning ikki qavati. Maydonlar — Legenda Sergeli sxemasidan.",
+  "scheme.sub": "Klubning ikki qavatida zallar, kiyinish xonalari va bugʻxonalar qayerda joylashganini koʻring.",
   "scheme.alt": "Legenda Sergeli klubining ikki qavatli sxemasi",
-  "plans.title": "Obuna",
+  "plans.title": "Sinov oyi",
   "plan.kicker": "Yangi mehmonlar uchun",
-  "plan.name": "Test-drayv",
-  "plan.desc": "Klub formati — obuna. Hammasi kiradi.",
-  "plans.shared": "Test-drayvga kiradi",
+  "plan.name": "Hammasi narxga kiradi",
+  "plan.desc": "Bir oy davomida kirish badalisiz mashq qiling. Keyin obunani rasmiylashtirishni oʻzingiz hal qilasiz.",
+  "plans.shared": "Narxga nimalar kiradi?",
   "feat.1": "Umumiy va ayollar trenajyor zallari",
   "feat.2": "Guruh dasturlari",
   "feat.3": "Kardiozona va choʻzilish zonasi",
@@ -104,46 +114,17 @@ const UZ = {
   "feat.5": "Fin saunasi",
   "feat.6": "Turk hammomi",
   "feat.7": "Bolalar guruh dasturlari zali",
-  "plan.later": "Test-drayvdan keyingi obuna narxi: aniqlanadi",
-  "sub.kicker": "Toʻlov qanday ishlaydi",
-  "sub.title": "Obuna,<br />klub kartasi emas",
-  "sub.lead":
-    "Klub kartasi — uzoq muddatga bir martalik xarid. Obuna boshqacha: kirish bir oyga, davom etishni oʻzingiz hal qilasiz.",
-  "sub.give": "Nima beradi",
-  "sub.b1": "Kirish oylik. Uzoq muddatni birdaniga toʻlash shart emas.",
-  "sub.b2": "Standart tarifni toʻlovdan oldin aytishadi.",
-  "sub.b3": "Bir martalik kirish badali — faqat sinovdan keyin qolsangiz.",
-  "sub.b4": "Obunani toʻxtatsangiz, keyingi yechim oʻzi boshlanmaydi.",
-  "sub.stop": "Qanday toʻxtatiladi",
-  "sub.s1": "Keyingi yechimdan oldin klubga yozing: Telegram-botga yoki menejerga.",
-  "sub.s2": "Obunani toʻxtatish kerakligini ayting.",
-  "sub.s3": "Yangilanmaydi. Yangi yechim boʻlmaydi.",
-  "sub.calm":
-    "Ortiqcha pul yechilmaydi. Keyingi oy faqat obuna davom etsa toʻlanadi. Summalarni toʻlovdan oldin aytishadi.",
-  "sub.gap": "Standart tarif va bir martalik kirish badali: aniqlanmoqda",
-  "try.kicker": "Oddiy qilib",
-  "try.title": "Avval<br />klubni sinang",
-  "try.lead":
-    "Test-drayv — bu mashq turi emas. Bu klubni kichik narxda sinab, u sizga mosmi, shuni tushunish.",
-  "try.offer": "Test-drayv 299\u00A0000 soʻm — hammasi kiradi",
-  "try.b1": "299\u00A0000 soʻm toʻlaysiz va klubdan foydalanasiz. Hammasi kiradi.",
-  "try.b2": "Obunani darhol rasmiylashtirish shart emas.",
-  "try.b3": "Klub mos kelsa, standart obunada qolasiz.",
-  "try.b4": "Shu payt bir martalik kirish badalini toʻlaysiz.",
-  "try.gap": "Standart tarif va kirish badali summasi: aniqlanmoqda",
-  "help.title": "Test-drayvdan boshlang",
-  "help.sub": "Telegramga yozing yoki qoʻngʻiroq qiling — Sergeli klubiga yozamiz",
-  "promo.title": "Boshlang<br /><span class=\"accent\">test-drayv</span>dan",
-  "promo.1": "Test-drayv 299 000 soʻm — hammasi kiradi",
-  "promo.2": "Klubning ikki qavati: zallar, guruh mashgʻulotlari va bugʻxonalar",
+  "help.title": "Sinov oyidan keyin",
+  "help.sub": "Davom etmoqchi boʻlsangiz, obunani rasmiylashtiring. Kirish badalini faqat bir marta toʻlaysiz. Keyin faqat oylik toʻlov qoladi.",
+  "promo.title": "Klub <span class=\"accent\">ichida</span>",
+  "promo.1": "Klub sxemasini koʻrish",
+  "promo.2": "Mashgʻulot turini tanlash",
   "about.alt": "Legenda® Sergeli klubiga kirish",
   "about.eyebrow": "Ertaga emas. Hozir.",
-  "about.ctaTitle": "Legenda<span class=\"tm\">®</span> Sergeliga qoʻshiling",
-  "about.ctaLead":
-    "Test-drayv 299 000 soʻm — hammasi kiradi. Telegramda ariza qoldiring — klubga yozamiz.",
+  "about.ctaTitle": "Sizni Legenda<span class=\"tm\">®</span> Sergelida kutamiz",
+  "about.ctaLead": "Birinchi tashrif vaqtini tanlash uchun Telegram orqali yozing yoki qoʻngʻiroq qiling.",
   "footer.title": "Kontaktlar",
-  "footer.addr": "Toshkent, Tursunzoda koʻchasi, 14<br />TRC Golden Life",
-  "footer.floor": "TRC qavati: aniqlanadi. Klub ichkarida ikki qavatni egallaydi.",
+  "footer.addr": "Toshkent, Tursunzoda koʻchasi, 14<br />Golden Life savdo markazi, 5-qavat",
   "footer.hours": "Dush–Juma 07:00–00:00<br />Shan–Yak 09:00–22:00",
   "map.title": "Legenda® Sergeli xaritada",
   "map.open": "Yandex Xaritalarda ochish",
@@ -231,6 +212,30 @@ function startCounts() {
   requestAnimationFrame(frame);
 }
 
+function updateTrialStatus(uz) {
+  if (Date.now() < Date.parse("2027-02-01T00:00:00+05:00")) return;
+  const expired = {
+    "meta.title": ["Legenda® Сергели — фитнес-клуб в ТРЦ Golden Life", "Legenda® Sergeli — Golden Life savdo markazidagi fitnes klub"],
+    "nav.plans": ["Условия", "Shartlar"],
+    "hero.terms": ["Условия посещения", "Tashrif shartlari"],
+    "hero.try": ["Узнать тарифы", "Tariflarni bilish"],
+    "plans.title": ["Знакомство с клубом", "Klub bilan tanishing"],
+    "plan.price": ["Предложение завершено", "Taklif muddati tugadi"],
+    "plan.name": ["", ""],
+    "plan.desc": ["Узнайте в Telegram, какие предложения действуют сейчас.", "Amaldagi takliflar haqida Telegram orqali bilib oling."],
+    "plan.deadline": ["", ""],
+    "plans.shared": ["В клубе", "Klubda"],
+    "help.title": ["Подписка", "Obuna"]
+  };
+  for (const [key, pair] of Object.entries(expired)) {
+    document.querySelectorAll('[data-i18n="' + key + '"]').forEach(node => {
+      node.textContent = pair[uz ? 1 : 0];
+      node.hidden = !node.textContent;
+    });
+  }
+  document.querySelectorAll('[data-i18n-content="meta.description"]').forEach(el =>
+    el.setAttribute("content", expired["meta.title"][uz ? 1 : 0]));
+}
 function applyLang(lang) {
   const uz = lang === "uz";
   document.documentElement.lang = uz ? "uz" : "ru";
@@ -271,6 +276,7 @@ function applyLang(lang) {
     btn.setAttribute("aria-pressed", on ? "true" : "false");
   });
 
+  updateTrialStatus(uz);
   paintCounts();
 
   try {
@@ -317,10 +323,8 @@ if (!reduceMotion && "IntersectionObserver" in window) {
     [".activities", [".section-title", ".section-sub", ".slide"]],
     [".recovery", [".section-title", ".zone"]],
     [".scheme", [".section-title", ".section-sub", ".scheme__figure"]],
-    ["#subscription", [".explain__kicker", ".section-title", ".explain__lead", ".explain__card", ".explain__calm", ".fact-gap"]],
-    ["#testdrive", [".explain__kicker", ".section-title", ".explain__lead", ".explain__offer", ".features", ".fact-gap"]],
     [".plans", [".section-title", ".plan", ".plans__shared"]],
-    [".help", [".help__title", ".help__sub", ".mini-card", ".help .cta-stack .btn"]],
+    [".help", [".help__title", ".help__sub", ".renewal", ".cta-stack .btn"]],
     [".promos", [".promo-heading", ".promo-card"]],
     [".about", [".about__eyebrow", ".about__cta-title", ".about__cta-lead", ".about .cta-stack .btn"]],
   ];
@@ -359,4 +363,72 @@ if (!reduceMotion && "IntersectionObserver" in window) {
       nodes.forEach(watch);
     });
   });
+}
+
+// First-party aggregate counters. Keep source labels categorical and never send the URL.
+function campaignSource(location, referrer) {
+  const params = new URLSearchParams(location.search);
+  const tag = (params.get("utm_source") || "").trim().toLowerCase();
+  const aliases = { ig: "instagram", insta: "instagram", instagram: "instagram", fb: "facebook",
+    facebook: "facebook", meta: "meta", tg: "telegram", telegram: "telegram", google: "google",
+    yandex: "yandex", ya: "yandex", qr: "qr" };
+  if (tag) return Object.hasOwn(aliases, tag) ? aliases[tag] : "other";
+  let host = "";
+  try { host = new URL(referrer).hostname; } catch {}
+  if (/(^|\.)instagram\.com$/.test(host)) return "instagram";
+  if (/(^|\.)facebook\.com$/.test(host)) return "facebook";
+  if (/(^|\.)(t\.me|telegram\.org)$/.test(host)) return "telegram";
+  if (/(^|\.)google\.(com|ru|uz)$/.test(host) || params.has("gclid")) return "google";
+  if (/(^|\.)yandex\.(com|ru|uz)$/.test(host) || params.has("yclid")) return "yandex";
+  if (params.has("fbclid")) return "meta";
+  return host && host !== location.hostname ? "other" : "direct";
+}
+
+function setupCounts() {
+  if (location.origin !== "https://surenmigorskiy-ui.github.io" ||
+      !location.pathname.startsWith("/legenda-sergeli-landing/")) return;
+  const source = campaignSource(location, document.referrer);
+  function count(event, placement) {
+    const action = {event, source, placement, language: document.documentElement.lang};
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({...action, club:"sergeli"});
+    fetch("https://legenda-sergeli-metrics.justlaugh8192.chatgpt.site/v1/collect", {
+      method:"POST", body: JSON.stringify(action), keepalive:true,
+      credentials:"omit", referrerPolicy:"strict-origin", redirect:"error",
+      headers:{"Content-Type":"text/plain;charset=UTF-8"}
+    }).catch(() => {});
+  }
+  count("page_view","page");
+  const card = document.getElementById("trial-month");
+  if (card && "IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting && e.intersectionRatio >= 0.4)) {
+        observer.disconnect();
+        count("offer_view","trial-month");
+      }
+    },{threshold:0.4});
+    observer.observe(card);
+  }
+  document.querySelectorAll("[data-set-lang]").forEach(btn => {
+    btn.addEventListener("click", () => count("language_change","header"));
+  });
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[href]");
+    if (!a) return;
+    const place = a.closest("[id]")?.id;
+    if (a.protocol === "tel:") count("phone_click",place);
+    else if (a.hostname === "t.me" && a.pathname === "/LegendaUZ_01_bot") count("telegram_click",place);
+    else if (a.hostname === "www.instagram.com") count("instagram_click","contact");
+    else if (a.hostname === "yandex.uz") count("map_click","contact");
+  });
+}
+if (typeof location !== "undefined") setupCounts();
+if (typeof window.addEventListener === "function") {
+  window.addEventListener("pageshow", () => updateTrialStatus(document.documentElement.lang === "uz"));
+  const checkDeadline = () => {
+    const left = Date.parse("2027-02-01T00:00:00+05:00") - Date.now();
+    if (left > 0) setTimeout(checkDeadline, Math.min(left, 86400000));
+    else updateTrialStatus(document.documentElement.lang === "uz");
+  };
+  checkDeadline();
 }

@@ -1990,19 +1990,6 @@ button {
   font-size: 36px;
 }
 
-.fact-gap {
-  margin: 16px 0 8px;
-  padding: 12px 14px;
-  border: 1px dashed rgba(255, 255, 255, 0.38);
-  border-radius: 8px;
-  color: #eee;
-  font-size: 14px;
-  line-height: 1.4;
-}
-
-.fact-gap--footer {
-  text-align: center;
-}
 
 .help__cards {
   display: flex;
@@ -2055,105 +2042,57 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .fact-gap--footer {
-    text-align: left;
-  }
 
   .about__media img {
     object-position: center 40%;
   }
-
-  .explain {
-    padding-left: max(32px, calc((100% - 920px) / 2));
-    padding-right: max(32px, calc((100% - 920px) / 2));
-  }
+}
+#plans, #trial-month, #subscription, #scheme { scroll-margin-top: 84px; }
+#subscription .help__cards { height: auto; max-width: 420px; }
+.renewal {
+  width: 100%;
+  padding: 24px;
+  background: #161616;
+  border-radius: 12px;
+  text-align: left;
+}
+.renewal h3 { margin: 0 0 10px; font: 800 21px/1.15 var(--headline); color: white; }
+.renewal p, .plan__desc { line-height: 1.5; }
+.renewal p { margin: 0; font-size: 15px; color: #eee; }
+.hero__cta .btn, #subscription .btn { white-space: normal; text-align: center; }
+@media (min-width: 900px) {
+  .plans.plans--single { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 30px; }
+  .plans--single .plans__shared { grid-column: 2; padding: 22px 20px; border: 0; }
+  .plans--single .features { grid-template-columns: 1fr; gap: 0; }
+  .plans--single .plan { justify-content: center; padding: 32px; }
+  .plans--single .plan__desc { font-size: 16px; max-width: 38ch; }
 }
 
-.explain {
-  background: #000;
-  padding: 48px var(--pad) 28px;
-}
-
-.explain--drive {
-  background: #0d0d0d;
-  padding-bottom: 40px;
-}
-
-.explain__kicker {
-  margin: 0 0 8px;
-  font-family: var(--headline);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--red);
-}
-
-.explain .section-title {
-  margin-bottom: 12px;
-}
-
-.explain__lead {
-  margin: 0 0 22px;
-  max-width: 40em;
-  font-size: 16px;
-  line-height: 1.45;
-  color: #eee;
-}
-
-.explain__card {
-  margin: 0 0 14px;
-  padding: 18px 16px 4px;
-  background: var(--card);
-  border-top: 3px solid var(--red);
-}
-
-.explain__card h3 {
-  margin: 0 0 14px;
-  font-family: var(--headline);
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.explain__steps {
-  margin: 0;
-  padding: 0 0 0 1.15em;
-}
-
-.explain__steps li {
-  margin: 0 0 12px;
-  padding-left: 4px;
-  font-size: 15px;
-  line-height: 1.4;
-}
-
-.explain__steps li::marker {
-  color: var(--red);
-  font-weight: 700;
-}
-
-.explain__offer {
+.hero__terms {
+  display: inline-block;
   margin: 0 0 16px;
-  max-width: 16em;
-  font-family: var(--headline);
-  font-size: 26px;
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
-  color: var(--red);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
-
-.explain__calm {
-  margin: 6px 0 14px;
-  max-width: 40em;
-  font-size: 15px;
-  line-height: 1.45;
-  color: #eee;
-}
-
-.explain .fact-gap {
-  margin-top: 8px;
+.hero__lead { margin-bottom: 12px; }
+.hero__cta .btn { line-height: 1.25; }
+#trial-month .plan__diff { font-size: 14px; margin-bottom: 12px; }
+#trial-month .plan__time { font-size: clamp(30px, 8vw, 46px); }
+#trial-month .plan__name { font-size: clamp(18px, 4vw, 22px); }
+#trial-month .plan__desc { font-size: 16px; margin-bottom: 12px; }
+.offer-deadline { color: #fff; border-left: 3px solid var(--red); padding: 2px 0 2px 12px; margin: 0 0 20px; font-size: 15px; line-height: 1.4; }
+#subscription .help__cards { width: 100%; }
+.renewal__prices { margin: 0 0 18px; }
+.renewal__prices div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; justify-content: space-between; border-bottom: 1px solid #444; padding: 12px 0; }
+.renewal__prices div:first-child { padding-top: 0; }
+.renewal__prices dt { font-size: 14px; color: #ddd; }
+.renewal__prices dd { color: #fff; font: 800 22px/1.2 var(--headline); margin: 0; white-space: nowrap; }
+@media (max-width: 420px) {
+  .hero__cta .btn { padding-inline: 8px; font-size: 14px; }
+  .hero__terms { font-size: 13px; }
+  .renewal__prices div { flex-direction: column; }
 }
