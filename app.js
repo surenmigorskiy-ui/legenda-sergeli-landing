@@ -48,7 +48,7 @@ const UZ = {
   "gallery.next": "Keyingi",
   "gallery.back": "Oldingi",
   "nav.faq": "Savollar",
-  "hero.price": "Sinov oyi 299 000 soʻm",
+  "hero.price": "Sinov oyi 299 000 so‘m",
   "hero.location": "Sergeli · Golden Life · 5-qavat",
   "footer.data": "Tashriflar statistikasi",
   "sub.fee": "199 000 soʻm",
@@ -58,7 +58,7 @@ const UZ = {
   "plan.deadline": "Oxirgi rasmiylashtirish kuni — 2027-yil 31-yanvar.",
   "hero.terms": "2027-yil 31-yanvargacha · Shartlar",
   "cta.rates": "Telegramda soʻrash",
-  "sub.stopText": "Keyingi toʻlov yechilishidan oldin menejerga yoki klubning Telegram-botiga yozib, obunani uzaytirmaslikni soʻrang.",
+  "sub.stopText": "Keyingi toʻlov yechilishidan oldin Telegram orqali menejerga yozib, obunani uzaytirmaslikni soʻrang.",
   "sub.stop": "Obunani qanday bekor qilish mumkin?",
   "plan.price": "299 000 soʻm",
   "meta.title": "Sinov oyi 299 000 soʻm — Legenda® Sergeli",
@@ -72,11 +72,11 @@ const UZ = {
   "nav.contact": "Kontaktlar",
   "nav.call": "Qoʻngʻiroq: +998 78 555 75 55",
   "hero.alt": "Legenda®dagi mashgʻulotlar",
-  "hero.title": "Oʻzingni<br />oʻzing <span class=\"accent\">qil</span>",
+  "hero.title": "O‘zingni<br />o‘zing <span class=\"accent\">yarat</span>",
   "hero.lead": "Trenajyor zallari, guruh mashgʻulotlari, sauna va hammom.",
   "hero.try": "Telegram orqali yozilish",
   "cta.try": "Telegram orqali yozilish",
-  "cta.call": "Qoʻngʻiroq qilish",
+  "cta.call": "Qo‘ng‘iroq qilish",
   "cta.write": "Telegramga yozish",
   "why.title": "Nega<br /><em>tanlashadi</em><br />Legenda<span class=\"tm\">®</span>",
   "why.l1": "1\u00A0700\u00A0m²",
@@ -91,6 +91,7 @@ const UZ = {
   "why.d5": "Tajribali instruktorlar bilan shaxsiy mashgʻulotlar",
   "why.l6": "Komfort",
   "why.d6": "Shkafchalar, dush, suv va ventilyatsiya",
+  "gallery.more": "Yandex Xaritalarda koʻproq rasmlar",
   "act.title": "Yoʻnalishlar va zonalar",
   "act.sub": "Legenda<span class=\"tm\">®</span> Sergeli fitnes-klubi — bu:",
   "act.1.alt": "Umumiy trenajyor zali",
@@ -103,27 +104,27 @@ const UZ = {
   "act.4": "Yakka kurashlar zonasi — 150 m²",
   "act.5.alt": "Funksional trening anjomlari",
   "act.5": "Ogʻirlik va funksional trening uchun anjomlar",
-  "act.6.label": "200 m²",
-  "act.6": "Ayollar uchun alohida trenajyor zali",
+  "act.6.alt": "Legenda Sergeli klubidagi gantellar",
+  "act.6": "Ayollar uchun alohida trenajyor zali — 200 m²",
   "act.7.label": "Choʻzilish",
   "act.7.alt": "Choʻzilish zonasi",
   "act.7": "Ikkinchi qavatda choʻzilish uchun alohida zona",
-  "act.8.label": "Bolalar",
+  "act.8.alt": "Koʻzgu va balet dastgohi bilan jihozlangan studiya",
   "act.8": "Bolalar guruh dasturlari zali va bolalar kiyinish xonasi",
-  "act.9.label": "Trener",
+  "act.9.alt": "Trenajyorda yuklamani sozlash",
   "act.9": "Trener bilan individual mashgʻulotlar. Narxini alohida soʻrang.",
-  "recovery.title": "Tiklanish zonalari",
-  "act.10.label": "Sauna",
-  "act.10": "Fin saunasi — erkaklar va ayollar kiyinish xonalaridagi quruq bugʻxona",
-  "act.11.label": "Hammom",
-  "act.11": "Turk hammomi — erkaklar va ayollar kiyinish xonalaridagi nam bugʻxona",
+  "recovery.title": "Kiyinish va dam olish xonalari",
+  "act.10.alt": "Klub kiyinish xonasidagi shkaflar",
+  "act.10": "Erkaklar va ayollar kiyinish xonalarida shaxsiy shkaflar va fin saunasi bor.",
+  "act.11.alt": "Kiyinish xonasidan dushga kirish",
+  "act.11": "Mashgʻulotdan keyin dush qabul qilib, turk hammomida dam olishingiz mumkin.",
   "scheme.title": "Klub sxemasi",
   "scheme.sub": "Klub ikki qavatni egallaydi. Kirish Golden Life savdo markazining 5-qavatida.",
   "scheme.alt": "Legenda Sergeli klubining ikki qavatli sxemasi",
   "plans.title": "Sinov oyi",
   "plan.kicker": "Yangi mehmonlar uchun",
-  "plan.name": "Hammasi narxga kiradi",
-  "plan.desc": "Bir oy davomida kirish badalisiz mashq qiling. Keyin mashgʻulotlarni davom ettirishni oʻzingiz hal qilasiz.",
+  "plan.name": "Kirish badalisiz",
+  "plan.desc": "Klubda mashq qilib koʻring. Bir oydan keyin davom ettirishni oʻzingiz hal qilasiz.",
   "plans.shared": "Narxga nimalar kiradi?",
   "feat.1": "Umumiy va ayollar trenajyor zallari",
   "feat.2": "Guruh dasturlari",
@@ -293,6 +294,8 @@ function applyLang(lang) {
     btn.setAttribute("aria-pressed", on ? "true" : "false");
   });
 
+  const managerUrl = uz ? "https://t.me/legendafitness_sergeli_mng" : "https://t.me/m/AUF3nBioNTk6";
+  document.querySelectorAll("[data-manager]").forEach(link => link.setAttribute("href", managerUrl));
   updateTrialStatus(uz);
   paintCounts();
 
@@ -315,7 +318,9 @@ try {
 } catch (err) {
   initialLang = "ru";
 }
-applyLang(initialLang);
+// Open in the language of the ad, with manual switching still available.
+const adLang = new URLSearchParams(location.search).get("lang");
+applyLang(adLang === "uz" || adLang === "ru" ? adLang : initialLang);
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const phoneMotion = window.matchMedia("(max-width: 767px)").matches;
@@ -438,9 +443,9 @@ function setupCounts() {
     if (!a) return;
     const place = a.closest("[id]")?.id;
     if (a.protocol === "tel:") count("phone_click",place);
-    else if (a.hostname === "t.me" && a.pathname === "/LegendaUZ_01_bot") count("telegram_click",place);
+    else if (a.hostname === "t.me" && ["/legendafitness_sergeli_mng", "/m/AUF3nBioNTk6"].includes(a.pathname)) count("telegram_click",place);
     else if (a.hostname === "www.instagram.com") count("instagram_click","contact");
-    else if (a.hostname === "yandex.uz") count("map_click","contact");
+    else if (a.hostname === "yandex.uz" && !a.pathname.endsWith("/gallery/")) count("map_click","contact");
   });
 }
 if (typeof location !== "undefined") setupCounts();
@@ -558,7 +563,7 @@ function enhanceLanding() {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
       overlay.showModal();
-      resizePlan(Math.max(1000,frame.clientWidth));
+      resizePlan(frame.clientWidth);
       frame.scrollTo(0,0);
     });
     smaller.addEventListener("click", () => resizePlan(image.offsetWidth / 1.5));
